@@ -2,6 +2,7 @@
 
 1. [Character](#character-related-classes)
 1. [Shop](#shop-related-classes)
+1. [Item](#item-related-classes)
 1. Map _**#TODO**_
 
 
@@ -67,6 +68,18 @@ Attribute | Default value | Description
 ----------|---------------|----------------------------------
 character | []            | Self instance, Character instance
 
+#### Events
+
+Name                          | Arguments
+------------------------------|------------------------------
+`battle:[before]attack`       | `[{attack: [Attack](#attack) instance}]`
+`battle:[after]attack`        | `[{attack: [Attack](#attack) instance}]`
+`battle:[before]defend`       | `[{attack: [Attack](#attack) instance}]`
+`battle:[after]defend`        | `[{attack: [Attack](#attack) instance}]`
+`battle:[before]takingDamage` | `[{status: { damage }}]`
+`battle:[after]takingDamage`  | `[{status: { damage }}]`
+
+
 ### Status
 
 Attribute | Default value | Description
@@ -113,6 +126,31 @@ name      | ''            | Slot name
 Attribute | Default value | Description
 ----------|---------------|---------------
 name      | ''            | Slot type name
+
+
+## Item related classes
+
+### Weapon
+
+class [Weapon](#weapon) extends [Item](#item)
+
+Attribute   | Default value | Description
+------------|---------------|------------------------------------------------
+name        | ''            | Item name
+weight      | 1             | Item weight
+type        | *required*    | Item type `item.EQUIPABLE` or `item.CONSUMABLE`
+slotType    | *required*    | [SlotType](#slottype) instance
+attacks     | *required*    | [Attack](#attack) instance
+floorDamage | 0             | Damage increment in every attack
+
+
+#### Attack
+
+Attribute | Default value | Description
+----------|---------------|-------------------------------------------------------
+damage    | 0             | Damage
+delay     | 0             | Weapon delay
+effects   | []            | Permanent effects to character with the weapon equiped
 
 
 ## Shop related classes
