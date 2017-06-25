@@ -1,7 +1,7 @@
 # Contents
 
-1. [Character](#character)
-1. [Shop](#shop)
+1. [Character](#character-related-classes)
+1. [Shop](#shop-related-classes)
 1. Map _**#TODO**_
 
 
@@ -115,3 +115,11 @@ Attribute | Default value | Description
 name      | ''            | Slot type name
 
 
+## Shop related classes
+
+### Shop
+
+Attribute | Default value | Description
+----------|---------------|---------------
+name      | ''            | Shop name
+items     | []            | List of Item instance
