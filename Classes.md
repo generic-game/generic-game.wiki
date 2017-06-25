@@ -160,4 +160,4 @@ effects   | []            | Permanent effects to character with the weapon equip
 Attribute | Default value | Description
 ----------|---------------|---------------
 name      | ''            | Shop name
-items     | []            | List of Item instance
+items     | []            | List of [Item](#item) instance
