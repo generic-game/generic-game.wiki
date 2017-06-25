@@ -72,10 +72,10 @@ character | []            | Self instance, Character instance
 
 Name                          | Arguments
 ------------------------------|------------------------------
-`battle:[before]attack`       | `[{attack: [Attack](#attack) instance}]`
-`battle:[after]attack`        | `[{attack: [Attack](#attack) instance}]`
-`battle:[before]defend`       | `[{attack: [Attack](#attack) instance}]`
-`battle:[after]defend`        | `[{attack: [Attack](#attack) instance}]`
+`battle:[before]attack`       | `[{attack: Attack instance}]`
+`battle:[after]attack`        | `[{attack: Attack instance}]`
+`battle:[before]defend`       | `[{attack: Attack instance}]`
+`battle:[after]defend`        | `[{attack: Attack instance}]`
 `battle:[before]takingDamage` | `[{status: { damage }}]`
 `battle:[after]takingDamage`  | `[{status: { damage }}]`
 
